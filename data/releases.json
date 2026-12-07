@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
-  "datasetUpdated": "2026-11-23",
-  "coverageThrough": "2026-11-23",
+  "datasetUpdated": "2026-12-07",
+  "coverageThrough": "2026-12-03",
   "notes": "Selective text-generating LLM history. Dates identify original public model launches or distinct dated checkpoint revisions. Later publication of the same weights is metadata and does not add another model release. Open/Closed classification follows availabilityPolicy, with announced schedules distinguished from confirmed weight publication. Legacy migrated records remain partly unverified. Excludes dedicated OCR-only, embedding-only, image-only and speech-only models. Qwen4-Max is a limited preview, distinct from a GA release; Tencent Hy4 is the formal model, distinct from Hy4 Preview.",
   "events": [
     {
@@ -5504,6 +5504,28 @@
       "verification": "verified",
       "event_type": "model_release",
       "notes": "First available November 23 via GLM Coding Plan, ZCode and Z.ai Chat. Z.ai listed the general API as coming soon and plans to publish weights after safety hardening. Weight publication is unscheduled."
+    },
+    {
+      "id": "mini-2026-12-03-minimax-m4",
+      "company": "mini",
+      "date": "2026-12-03",
+      "title": "MiniMax M4",
+      "models": [
+        "MiniMax-M4"
+      ],
+      "availability": "open",
+      "capabilities": [
+        "Multimodal",
+        "Reasoning",
+        "Coding"
+      ],
+      "source": "https://platform.minimax.io/docs/release-notes/models",
+      "verification": "verified",
+      "event_type": "api_release",
+      "weight_status": "announced",
+      "weight_release_window": "targeted within a few weeks of the announcement, pending safety evaluations",
+      "weight_schedule_source": "https://www.minimax.io/blog/m4",
+      "notes": "Launched December 3 via MiniMax Code and API. The model has 2.74T total parameters, 66B active parameters per token and a 1M-token context window. The official M4 repository still listed weight publication as pending on December 7, 2026."
     }
   ],
   "availabilityPolicy": "Open includes published models and models with an explicit, sourced commitment to publish weights within a few months. An unspecified future open-source intention alone is insufficient. Model dates use the original public launch; later weight publication is metadata, never a duplicate launch."
