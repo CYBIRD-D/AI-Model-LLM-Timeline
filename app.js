@@ -439,7 +439,7 @@ const DOT_TIER_RULES={
   secondary:[/^moonshot-v1-auto$|^kimi-thinking-preview$|^Kimi[ -]K2\.(?:7 Code|8 Preview)$|^Kimi-(?:VL|Dev|Linear)\b/i]
  },
  mini:{
-  flagship:[/^abab6(?:-chat|\.5)?$|^MiniMax[ -](?:Text-01|M[123](?:\.\d+)?)$/i],
+  flagship:[/^abab6(?:-chat|\.5)?$|^MiniMax[ -](?:Text-01|M[1-4](?:\.\d+)?)$/i],
   secondary:[/^abab6\.5s$|^MiniMax[ -]M\d(?:\.\d+)?-Flash$/i]
  }
 };

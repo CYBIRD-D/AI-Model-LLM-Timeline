@@ -24,9 +24,9 @@ An interactive release-history explorer for text-generating AI models, hosted on
 
 The timeline "Named models" counter counts expanded display labels derived from explicitly specified variants. Because some legacy source labels are ambiguous, it is not a definitive count of all published models.
 
-The site loads its release records from [`data/releases.json`](./data/releases.json). This file currently contains **346 release entries**. Four duplicate weight-publication events have been merged into their original model launches. Entries migrated from the previous HTML version are **not automatically validated**; newly added entries carry source URLs and verification status.
+The site loads its release records from [`data/releases.json`](./data/releases.json). This file currently contains **347 release entries**. Four duplicate weight-publication events have been merged into their original model launches. Entries migrated from the previous HTML version are **not automatically validated**; newly added entries carry source URLs and verification status.
 
-**Coverage:** The latest documented release in this dataset is **November 23, 2026** (GLM-5.4). The dataset update date is **November 23, 2026**. Coverage of releases before and after May 2026 is selective, **not an exhaustive census**. Historical entries without primary sources remain unverified; the page exposes missing references rather than inventing them.
+**Coverage:** The latest documented release in this dataset is **December 3, 2026** (MiniMax M4). The dataset update date is **December 7, 2026**. Coverage of releases before and after May 2026 is selective, **not an exhaustive census**. Historical entries without primary sources remain unverified; the page exposes missing references rather than inventing them.
 
 A data entry has the following structure:
 
@@ -59,8 +59,9 @@ A data entry has the following structure:
 | MiniMax M3.1 Flash | 2026-10-19 | Published 2026-10-23 |
 | Kimi K3.1 Pro | 2026-10-23 | Publication announced by November 4 |
 | Tencent Hy4 | 2026-11-04 | Publication announced in the coming days |
+| MiniMax M4 | 2026-12-03 | Publication targeted within a few weeks, pending safety evaluations |
 
-Sources for announced schedules: [Mistral](https://mistral.ai/news/mistral-large-4/), [Kimi](https://www.kimi.com/en/blog/kimi-k3-1-pro), [Tencent](https://www.tencent.com/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models/) and [Z.ai](https://z.ai/blog/glm-5.3) (GLM-5.3: within two weeks of its August 14 launch).
+Sources for announced schedules: [Mistral](https://mistral.ai/news/mistral-large-4/), [Kimi](https://www.kimi.com/en/blog/kimi-k3-1-pro), [Tencent](https://www.tencent.com/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models/), [MiniMax](https://www.minimax.io/blog/m4), and [Z.ai](https://z.ai/blog/glm-5.3) (GLM-5.3: within two weeks of its August 14 launch).
 
 ## November 13, 2026: Carbon, Hydrogen, Ember, and Qwen4-Max Preview
 

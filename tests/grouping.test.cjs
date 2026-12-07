@@ -128,7 +128,7 @@ test('Dots preserve the dataset within each availability track and rank each rel
   'ChatGLM-130B':'flagship','ChatGLM-6B':'flagship','GLM-5.3':'flagship','GLM-5.3-Flash':'secondary',
   'Hy4':'flagship','Hy4 flash':'secondary',
   'Kimi K3.1 Pro':'flagship','Kimi K2.7 Code':'secondary',
-  'MiniMax M3':'flagship','MiniMax-M3.1-Flash':'secondary'
+  'MiniMax M3':'flagship','MiniMax-M3.1-Flash':'secondary','MiniMax-M4':'flagship'
  };
  const actual=new Map();
  for(const company of new Set(data.events.map(e=>e.company)))for(const availability of ['open','closed']){
@@ -275,7 +275,7 @@ test('Weights metadata never shifts the original launch or adds a duplicate rele
   assert.equal(data.events.filter(e=>e.company===event.company&&JSON.stringify(e.models)===JSON.stringify(event.models)).length,1);
  }
  assert.ok(!data.events.some(e=>e.event_type==='weights_release'));
- for(const id of ['hy-2026-11-04-hy4-ga','moon-2026-10-23-kimi-k3-1-pro-api_release','mis-2026-10-06-mistral-large-4-preview','glm-2026-08-14-glm-5-3']){
+ for(const id of ['hy-2026-11-04-hy4-ga','moon-2026-10-23-kimi-k3-1-pro-api_release','mis-2026-10-06-mistral-large-4-preview','glm-2026-08-14-glm-5-3','mini-2026-12-03-minimax-m4']){
   const event=data.events.find(e=>e.id===id);
   assert.equal(event.availability,'open');assert.equal(event.weight_status,'announced');
   assert.ok(event.weight_release_window&&event.weight_schedule_source);
