@@ -267,7 +267,7 @@ function familyNameForEvent(event){
  if(/^Claude\s+\d+(?:\.\d+)?$/i.test(family)){
   const version=family.slice("Claude ".length).replaceAll(".","\\.");
   match=name=>new RegExp("^Claude\\s+(?:(?:Opus|Sonnet|Haiku|Instant)\\s+)?"+version+"(?=$|[-\\s])","i").test(name);
- }else if(/^(?:GPT-\d+(?:\.\d+)*|Qwen\d+(?:\.\d+)*|Gemma\s+\d+(?:\.\d+)*|Gemini\s+\d+(?:\.\d+)*|Llama\s+\d+(?:\.\d+)*|DeepSeek-[A-Z]\d+(?:\.\d+)*|GLM-\d+(?:\.\d+)*)$/i.test(family)){
+ }else if(/^(?:GPT-\d+(?:\.\d+)*|Qwen\d+(?:\.\d+)*|Gemma\s+\d+(?:\.\d+)*|Gemini\s+\d+(?:\.\d+)*|Llama\s+\d+(?:\.\d+)*|DeepSeek-[A-Z]\d+(?:\.\d+)*|GLM-\d+(?:\.\d+)*|Hy-MT[23])$/i.test(family)){
   match=name=>new RegExp("^"+escaped+"(?=$|[\\s-])","i").test(name);
  }else return null;
  return names.every(match)?family+" Family":null;
@@ -399,7 +399,7 @@ const groupRecords=new Map();
 const DOT_TIER_RULES={
  oai:{
   flagship:[/^ChatGPT \/ GPT-3\.5 series$|^GPT-3\.5 Turbo$/i,/^GPT-4(?:V|o|\.1|\.5)?(?:$| (?!mini\b|nano\b))/i,/^GPT-5(?:\.[1-5])?(?:$| (?:Thinking|Pro)$)/i,/^GPT-(?:5\.6 Sol|6(?:\.\d+)? Astra)\b/i,/^(?:OpenAI )?o[13](?:$|-(?:preview|pro)$| pro mode$)/i,/^gpt-oss-120b$/i],
-  secondary:[/^GPT-3\.5 Turbo\b|^GPT-[45](?:\.\d+|o)? (?:mini|Instant)\b/i,/^GPT-(?:5\.6 Terra|6(?:\.\d+)? Sol)\b/i,/^o[134]-mini$|^gpt-oss-20b$/i,/^codex-1$|^GPT-5(?:\.\d+)?-Codex(?:-Max)?$/i]
+  secondary:[/^GPT-3\.5 Turbo\b|^GPT-[45](?:\.\d+|o)? (?:mini|Instant)\b/i,/^GPT-(?:(?:5\.6|6\.1) Terra|6(?:\.\d+)? Sol)\b/i,/^o[134]-mini$|^gpt-oss-20b$/i,/^codex-1$|^GPT-5(?:\.\d+)?-Codex(?:-Max)?$/i]
  },
  anth:{
   flagship:[/^Claude [12]\.\d+$|^Claude (?:Opus|Fable|Mythos)\b|^Claude \d+(?:\.\d+)? (?:Opus|Fable|Mythos)\b/i,/^Claude 3\.[57] Sonnet\b/i],
@@ -407,10 +407,10 @@ const DOT_TIER_RULES={
  },
  goog:{
   flagship:[/^Gemini (?:1\.0 Ultra|Ultra 1\.0|(?:1\.5|[23](?:\.\d+)?) Pro|2\.5 Deep Think|4 (?:Argon|Carbon))\b/i,/^Gemma (?:1 7B|1\.1|2 27B|3 27B|4 31B)(?:$|\b)/i],
-  secondary:[/^Gemini (?:1\.0 Pro|4 Neon)\b|^Gemini \d+(?:\.\d+)? Flash(?:$| )/i,/^Gemma (?:1 2B|2 9B|3 12B|4 26B)\b/i]
+  secondary:[/^Gemini (?:1\.0 Pro|4 Neon)\b|^Gemini \d+(?:\.\d+)? Flash(?:$| )/i,/^Gemma (?:1 2B|2 9B|3 12B|4 (?:12|26)B)\b/i]
  },
  meta:{
-  flagship:[/^LLaMA(?: [23](?:\.1)?| 3\.3\b.*| 4 Maverick)?$|^Muse (?:Spark(?: 1\.\d+)?|Wonder Full)$/i],
+  flagship:[/^LLaMA(?: [23](?:\.1)?| 3\.3\b.*| 4 Maverick)?$|^Muse (?:Spark(?: 1\.\d+| Open)?|Wonder Full)$/i],
   secondary:[/^Llama 3\.2\b|^Llama 4 Scout\b|^Muse Wonder$/i]
  },
  mis:{
@@ -433,7 +433,7 @@ const DOT_TIER_RULES={
   flagship:[/^ChatGLM(?:-130B|[23]-6B)$|^GLM-4(?:$|-0520$|-Plus$|-9B(?:-Chat)?$|-32B(?:-Base)?-0414$)/i,/^GLM-(?:4\.[567]|5(?:\.\d+)?|Z1(?:-Rumination)?-32B-0414)$/i],
   secondary:[/^ChatGLM-6B$|^GLM-(?:4-9B-(?:Chat-1M|0414)|4V-9B|Z1-9B-0414|(?:4\.\d|5\.\d)-(?:Air|Flash))$/i]
  },
- hy:{flagship:[/^Hy4$/i],secondary:[/^Hy4[ -]Flash$/i]},
+ hy:{flagship:[/^Hy[34](?: Preview)?$/i],secondary:[/^Hy4[ -]Flash$/i]},
  moon:{
   flagship:[/^moonshot-v1$|^(?:Kimi[ -])?k1(?:\.5)?$|^Moonlight-16B-A3B$/i,/^Kimi[ -]K(?:2(?:$|-0905$|-thinking$|\.[56]$)|3(?:$|\.1 Pro$))/i],
   secondary:[/^moonshot-v1-auto$|^kimi-thinking-preview$|^Kimi[ -]K2\.(?:7 Code|8 Preview)$|^Kimi-(?:VL|Dev|Linear)\b/i]

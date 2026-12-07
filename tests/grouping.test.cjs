@@ -33,13 +33,15 @@ test('OpenAI families keep each launch date and retain their members in every ca
  assert.equal(groups.find(g=>g.date==='2025-04-16').family,undefined);
 });
 
-test('Mistral and Muse Wonder variants share cards only within the same family and launch',()=>{
- const entries=data.events.filter(e=>e.company==='mis'||e.company==='meta');
+test('Named Mistral, Meta and Hunyuan families retain their variants on one card',()=>{
+ const entries=data.events.filter(e=>['mis','meta','hy'].includes(e.company));
  const families=[
   ['2025-07-15','Voxtral Family',['Voxtral Small','Voxtral Mini']],
   ['2025-12-02','Ministral 3 Family',['Ministral 3 - 3B','Ministral 3 - 8B','Ministral 3 - 14B']],
   ['2025-12-09','Devstral 2 Family',['Devstral 2','Devstral Small 2']],
-  ['2026-10-12','Muse Wonder Family',['Muse Wonder','Muse Wonder Full']]
+  ['2026-05-21','Hy-MT2 Family',['Hy-MT2-1.8B','Hy-MT2-7B','Hy-MT2-30B-A3B']],
+  ['2026-10-12','Muse Wonder Family',['Muse Wonder','Muse Wonder Full']],
+  ['2026-11-24','Hy-MT3 Family',['Hy-MT3-1.8B','Hy-MT3-7B','Hy-MT3-30B-A3B']]
  ];
  for(const density of ['overview','detail','models'])for(const zoom of [.4,2.8]){
   const cards=run('state.density=density;state.zoom=zoom;state.fromMonth="2022-11";layoutEvents(entries,2.08*zoom).cards',{entries,density,zoom});
@@ -117,13 +119,13 @@ test('Dots preserve both named and inferred families, including those spanning m
 test('Dots preserve the dataset within each availability track and rank each release group',()=>{
  const examples={
   'Claude 3.5 Sonnet (20240620)':'flagship','Claude Sonnet 4.5':'secondary',
-  'GPT-6.2 Astra':'flagship','GPT-6.2 Sol':'flagship','gpt-oss-120b':'flagship','gpt-oss-20b':'flagship',
+  'GPT-6.2 Astra':'flagship','GPT-6.2 Sol':'flagship','GPT-6.1 Terra':'secondary','gpt-oss-120b':'flagship','gpt-oss-20b':'flagship',
   'Gemma 4 31B':'flagship','Gemma 4 26B A4B':'flagship','Gemma 4 E2B':'flagship',
-  'Gemini 4 Carbon':'flagship','Gemini 4 Neon':'secondary',
-  'Muse Wonder Full':'flagship','Muse Wonder':'flagship',
+  'Gemini 4 Carbon':'flagship','Gemini 4 Neon':'secondary','Gemma 4 12B Unified':'secondary',
+  'Muse Wonder Full':'flagship','Muse Wonder':'flagship','Muse Spark Open':'flagship',
   'Mistral 7B 0.1':'flagship','Mistral Medium 3.5':'flagship','Mistral Small 4':'secondary',
   'DeepSeek-V4-Pro':'flagship','DeepSeek-V4-Flash':'flagship','DeepSeek-V4-Flash-0731':'secondary',
-  'Qwen3-235B-A22B':'flagship','Qwen3-30B-A3B':'flagship','Qwen3.8-Flash-Next':'secondary',
+  'Qwen3-235B-A22B':'flagship','Qwen3-30B-A3B':'flagship','Qwen3.8-Flash-Next':'secondary','Qwen4-35B-A3B':'secondary',
   'Grok 4 Heavy':'flagship','Grok 4':'flagship',
   'ChatGLM-130B':'flagship','ChatGLM-6B':'flagship','GLM-5.3':'flagship','GLM-5.3-Flash':'secondary',
   'Hy4':'flagship','Hy4 flash':'secondary',
@@ -165,7 +167,7 @@ test('Gemma parameter variants stay grouped in all modes and at both zoom limits
  const entries=data.events.filter(e=>e.company==='goog'&&e.models.some(m=>/gemma/i.test(m)));
  for(const density of ['overview','detail','models'])for(const zoom of [.4,1.3,2.8]){
   const html=run('state.density=density;state.zoom=zoom;state.fromMonth="2022-11";layoutEvents(entries,2.08*zoom).cards.map(c=>c.html).join("")',{entries,density,zoom});
-  for(const name of ['Gemma 3n Family','PaliGemma 2 Family','PaliGemma 2 mix Family','MedGemma Family','TranslateGemma Family','Gemma 4 Family']){
+  for(const name of ['Gemma 3n Family','PaliGemma 2 Family','PaliGemma 2 mix Family','MedGemma Family','MedGemma 2 Family','TranslateGemma Family','Gemma 4 Family']){
    assert.equal(html.split(`aria-label="${name} —`).length-1,1,`${density}/${zoom}: ${name}`);
   }
   assert.doesNotMatch(html,/aria-label="Gemma 4 (?:E2B|E4B|31B|26B)/);
@@ -268,18 +270,26 @@ test('Weights metadata never shifts the original launch or adds a duplicate rele
   ['mini-2026-06-01-minimax-m3','2026-06-01','2026-06-12'],
   ['moon-2026-07-16-kimi-k3','2026-07-16','2026-07-27'],
   ['deep-2026-08-21-deepseek-v4-flash-vision-exp-api_release','2026-08-21','2026-08-31'],
-  ['mini-2026-10-19-minimax-m3-1-flash-api_release','2026-10-19','2026-10-23']
+  ['mini-2026-10-19-minimax-m3-1-flash-api_release','2026-10-19','2026-10-23'],
+  ['mis-2026-10-29-mistral-large-4','2026-10-29','2026-10-29'],
+  ['moon-2026-10-23-kimi-k3-1-pro-api_release','2026-10-23','2026-11-04'],
+  ['hy-2026-11-04-hy4-ga','2026-11-04','2026-11-20'],
+  ['qwen-2026-12-03-qwen4-35b-a3b','2026-12-03','2026-12-03']
  ]){
   const event=data.events.find(e=>e.id===id);
   assert.equal(event.date,date);assert.equal(event.weight_release_date,weightDate);assert.equal(event.availability,'open');
   assert.equal(data.events.filter(e=>e.company===event.company&&JSON.stringify(e.models)===JSON.stringify(event.models)).length,1);
  }
  assert.ok(!data.events.some(e=>e.event_type==='weights_release'));
- for(const id of ['hy-2026-11-04-hy4-ga','moon-2026-10-23-kimi-k3-1-pro-api_release','mis-2026-10-06-mistral-large-4-preview','glm-2026-08-14-glm-5-3','mini-2026-12-03-minimax-m4']){
+ for(const id of ['glm-2026-08-14-glm-5-3','mini-2026-12-03-minimax-m4']){
   const event=data.events.find(e=>e.id===id);
   assert.equal(event.availability,'open');assert.equal(event.weight_status,'announced');
   assert.ok(event.weight_release_window&&event.weight_schedule_source);
   assert.ok(!event.weight_release_date);
  }
+ const preview=data.events.find(e=>e.id==='mis-2026-10-06-mistral-large-4-preview');
+ assert.equal(preview.date,'2026-10-06');
+ assert.equal(preview.availability,'closed');
+ assert.equal(preview.weight_release_date,undefined);
  assert.equal(new Set(data.events.map(e=>e.id)).size,data.events.length);
 });

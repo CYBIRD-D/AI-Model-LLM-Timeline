@@ -2,7 +2,7 @@
   "schemaVersion": 3,
   "datasetUpdated": "2026-12-07",
   "coverageThrough": "2026-12-03",
-  "notes": "Selective text-generating LLM history. Dates identify original public model launches or distinct dated checkpoint revisions. Later publication of the same weights is metadata and does not add another model release. Open/Closed classification follows availabilityPolicy, with announced schedules distinguished from confirmed weight publication. Legacy migrated records remain partly unverified. Excludes dedicated OCR-only, embedding-only, image-only and speech-only models. Qwen4-Max is a limited preview, distinct from a GA release; Tencent Hy4 is the formal model, distinct from Hy4 Preview.",
+  "notes": "Selective text-generating LLM history. Dates identify original public model launches or distinct dated checkpoint revisions. Later publication of the same weights is metadata and does not add another model release. Open/Closed classification follows availabilityPolicy, with announced schedules distinguished from confirmed weight publication. Legacy migrated records remain partly unverified. The timeline covers language models that generate text, including multimodal and text translation models. World models, embedding models, OCR-only systems and models whose output is limited to images, video, audio or transcription are out of scope.",
   "events": [
     {
       "id": "oai-2022-11-30-1",
@@ -3310,6 +3310,24 @@
       "verification": "unverified"
     },
     {
+      "id": "goog-2025-09-25-gemini-robotics-er-1-5",
+      "company": "goog",
+      "date": "2025-09-25",
+      "title": "Gemini Robotics-ER 1.5",
+      "models": [
+        "Gemini Robotics-ER 1.5"
+      ],
+      "availability": "closed",
+      "capabilities": [
+        "Multimodal",
+        "Reasoning"
+      ],
+      "source": "https://developers.googleblog.com/en/building-the-next-generation-of-physical-agents-with-gemini-robotics-er-15/",
+      "verification": "verified",
+      "event_type": "limited_preview",
+      "notes": "First broadly available Gemini Robotics embodied-reasoning model. The public Gemini API and AI Studio preview returns language and reasoning for robotics tasks."
+    },
+    {
       "id": "anth-2025-09-29-207",
       "company": "anth",
       "date": "2025-09-29",
@@ -4202,12 +4220,33 @@
       "models": [
         "Muse Spark"
       ],
-      "availability": "open",
+      "availability": "closed",
       "capabilities": [
-        "General"
+        "Multimodal",
+        "Reasoning"
       ],
-      "source": null,
-      "verification": "unverified"
+      "source": "https://ai.meta.com/blog/introducing-muse-spark-msl/",
+      "verification": "verified",
+      "event_type": "model_release",
+      "notes": "The April launch was available on Meta AI and in a private API preview. Meta published the separately post-trained Muse Spark Open checkpoint in October."
+    },
+    {
+      "id": "goog-2026-04-14-gemini-robotics-er-1-6",
+      "company": "goog",
+      "date": "2026-04-14",
+      "title": "Gemini Robotics-ER 1.6",
+      "models": [
+        "Gemini Robotics-ER 1.6"
+      ],
+      "availability": "closed",
+      "capabilities": [
+        "Multimodal",
+        "Reasoning"
+      ],
+      "source": "https://deepmind.google/blog/gemini-robotics-er-1-6/",
+      "verification": "verified",
+      "event_type": "limited_preview",
+      "notes": "Gemini API and AI Studio preview for spatial reasoning and tool-enabled task planning."
     },
     {
       "id": "anth-2026-04-16-266",
@@ -4316,6 +4355,27 @@
       "verification": "unverified"
     },
     {
+      "id": "hy-2026-04-23-hy3-preview",
+      "company": "hy",
+      "date": "2026-04-23",
+      "title": "Hy3 Preview",
+      "models": [
+        "Hy3 Preview"
+      ],
+      "availability": "open",
+      "capabilities": [
+        "Reasoning",
+        "Coding"
+      ],
+      "source": "https://github.com/Tencent-Hunyuan/Hy3-preview#news",
+      "verification": "verified",
+      "event_type": "limited_preview",
+      "notes": "Tencent released the reasoning and coding preview with downloadable weights on April 23.",
+      "weight_status": "published",
+      "weight_release_date": "2026-04-23",
+      "weight_source": "https://huggingface.co/tencent/Hy3-preview"
+    },
+    {
       "id": "deep-2026-04-24-272",
       "company": "deep",
       "date": "2026-04-24",
@@ -4415,6 +4475,28 @@
       "event_type": "model_release"
     },
     {
+      "id": "hy-2026-05-21-hy-mt2-family",
+      "company": "hy",
+      "date": "2026-05-21",
+      "title": "Hy-MT2 Family",
+      "models": [
+        "Hy-MT2-1.8B",
+        "Hy-MT2-7B",
+        "Hy-MT2-30B-A3B"
+      ],
+      "availability": "open",
+      "capabilities": [
+        "General"
+      ],
+      "source": "https://github.com/Tencent-Hunyuan/Hy-MT3#news",
+      "verification": "verified",
+      "event_type": "model_release",
+      "notes": "Three text translation checkpoints were released on the same date.",
+      "weight_status": "published",
+      "weight_release_date": "2026-05-21",
+      "weight_source": "https://huggingface.co/tencent/Hy-MT2-30B-A3B"
+    },
+    {
       "id": "anth-2026-05-28-claude-opus-4-8",
       "company": "anth",
       "date": "2026-05-28",
@@ -4487,6 +4569,28 @@
       "event_type": "model_release"
     },
     {
+      "id": "goog-2026-06-03-gemma-4-12b-unified",
+      "company": "goog",
+      "date": "2026-06-03",
+      "title": "Gemma 4 12B Unified",
+      "models": [
+        "Gemma 4 12B Unified"
+      ],
+      "availability": "open",
+      "capabilities": [
+        "Multimodal",
+        "Reasoning",
+        "Coding"
+      ],
+      "source": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemma-4-12b/",
+      "verification": "verified",
+      "event_type": "model_release",
+      "notes": "Separate 12B dense checkpoint with a unified multimodal architecture. Released after the original March Gemma 4 family.",
+      "weight_status": "published",
+      "weight_release_date": "2026-06-03",
+      "weight_source": "https://huggingface.co/google/gemma-4-12B-it"
+    },
+    {
       "id": "anth-2026-06-09-claude-fable-5-and-mythos-5",
       "company": "anth",
       "date": "2026-06-09",
@@ -4503,6 +4607,27 @@
       "source": "https://www.anthropic.com/news/claude-fable-5-mythos-5",
       "verification": "verified",
       "event_type": "model_release"
+    },
+    {
+      "id": "goog-2026-06-10-diffusiongemma-26b-a4b",
+      "company": "goog",
+      "date": "2026-06-10",
+      "title": "DiffusionGemma 26B-A4B",
+      "models": [
+        "DiffusionGemma 26B-A4B"
+      ],
+      "availability": "open",
+      "capabilities": [
+        "Multimodal",
+        "Reasoning"
+      ],
+      "source": "https://blog.google/innovation-and-ai/technology/developers-tools/diffusion-gemma-faster-text-generation/",
+      "verification": "verified",
+      "event_type": "model_release",
+      "notes": "Experimental 26B mixture-of-experts model that uses diffusion to generate text. Released under Apache 2.0.",
+      "weight_status": "published",
+      "weight_release_date": "2026-06-10",
+      "weight_source": "https://huggingface.co/google/diffusiongemma-26B-A4B-it"
     },
     {
       "id": "moon-2026-06-12-kimi-k2-7-code",
@@ -4588,6 +4713,27 @@
       "source": "https://docs.mistral.ai/models/leanstral-1-5",
       "verification": "verified",
       "event_type": "model_release"
+    },
+    {
+      "id": "hy-2026-07-06-hy3",
+      "company": "hy",
+      "date": "2026-07-06",
+      "title": "Hy3",
+      "models": [
+        "Hy3"
+      ],
+      "availability": "open",
+      "capabilities": [
+        "Reasoning",
+        "Coding"
+      ],
+      "source": "https://github.com/Tencent-Hunyuan/Hy3",
+      "verification": "verified",
+      "event_type": "general_availability",
+      "notes": "The formal release adds further post-training to the April preview. The updated weights shipped under Apache 2.0 on July 6.",
+      "weight_status": "published",
+      "weight_release_date": "2026-07-06",
+      "weight_source": "https://huggingface.co/tencent/Hy3"
     },
     {
       "id": "meta-2026-07-09-muse-spark-1-1",
@@ -4733,6 +4879,25 @@
       "event_type": "model_release"
     },
     {
+      "id": "goog-2026-07-30-gemini-robotics-er-2",
+      "company": "goog",
+      "date": "2026-07-30",
+      "title": "Gemini Robotics-ER 2",
+      "models": [
+        "Gemini Robotics-ER 2"
+      ],
+      "availability": "closed",
+      "capabilities": [
+        "Multimodal",
+        "Reasoning",
+        "Coding"
+      ],
+      "source": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-robotics-er-2/",
+      "verification": "verified",
+      "event_type": "limited_preview",
+      "notes": "Available through Gemini API and AI Studio as gemini-robotics-er-2-preview. The vision-language model takes multimodal inputs and returns text, including planning and reasoning."
+    },
+    {
       "id": "deep-2026-07-31-deepseek-v4-flash-0731-model_update",
       "company": "deep",
       "date": "2026-07-31",
@@ -4751,6 +4916,25 @@
       "notes": "GA/post-training refresh of the April 24 V4-Flash Preview. Official DeepSeek changelog names the 0731 checkpoint. Downloadable weights released.",
       "related_model": "DeepSeek-V4-Flash",
       "weight_source": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731"
+    },
+    {
+      "id": "qwen-2026-08-03-qwen3-8-max",
+      "company": "qwen",
+      "date": "2026-08-03",
+      "title": "Qwen3.8-Max",
+      "models": [
+        "Qwen3.8-Max"
+      ],
+      "availability": "closed",
+      "capabilities": [
+        "Multimodal",
+        "Reasoning",
+        "Coding"
+      ],
+      "source": "https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen3-8-max",
+      "verification": "verified",
+      "event_type": "api_release",
+      "notes": "The August 3 hosted flagship supports vision and additional inference modes. The related text checkpoint Qwen3.8-2.4T-A95B shipped on August 12."
     },
     {
       "id": "meta-2026-08-05-muse-spark-1-2",
@@ -4801,7 +4985,10 @@
       ],
       "source": "https://github.com/QwenLM/Qwen3.8",
       "verification": "verified",
-      "event_type": "model_release"
+      "event_type": "model_release",
+      "weight_status": "published",
+      "weight_release_date": "2026-08-12",
+      "weight_source": "https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B"
     },
     {
       "id": "xai-2026-08-12-grok-4-6",
@@ -4958,6 +5145,44 @@
       "weight_source": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next"
     },
     {
+      "id": "goog-2026-08-27-gemini-omni-1-1-flash",
+      "company": "goog",
+      "date": "2026-08-27",
+      "title": "Gemini Omni 1.1 Flash",
+      "models": [
+        "Gemini Omni 1.1 Flash"
+      ],
+      "availability": "closed",
+      "capabilities": [
+        "Multimodal"
+      ],
+      "source": "https://blog.google/innovation-and-ai/technology/developers-tools/build-with-gemini-omni-1-1-flash/",
+      "verification": "verified",
+      "event_type": "api_release",
+      "notes": "The Gemini API rollout began August 27. Google Cloud documents both text responses and video output for the 1.1 release."
+    },
+    {
+      "id": "hy-2026-08-28-hy4-preview",
+      "company": "hy",
+      "date": "2026-08-28",
+      "title": "Hy4 Preview",
+      "models": [
+        "Hy4 Preview"
+      ],
+      "availability": "open",
+      "capabilities": [
+        "Reasoning",
+        "Coding"
+      ],
+      "source": "https://www.tencent.com/tencent-releases-and-open-sources-tencent-hy4-preview/",
+      "verification": "verified",
+      "event_type": "limited_preview",
+      "notes": "The August preview launched with downloadable weights. Tencent released a separate, native multimodal version in November.",
+      "weight_status": "published",
+      "weight_release_date": "2026-08-28",
+      "weight_source": "https://huggingface.co/tencent/Hy4-preview"
+    },
+    {
       "id": "anth-2026-09-01-claude-fable-mythos-5-1",
       "company": "anth",
       "date": "2026-09-01",
@@ -5079,6 +5304,25 @@
       "event_type": "limited_preview"
     },
     {
+      "id": "qwen-2026-09-18-qwen3-8-omni-flash",
+      "company": "qwen",
+      "date": "2026-09-18",
+      "title": "Qwen3.8-Omni-Flash",
+      "models": [
+        "Qwen3.8-Omni-Flash"
+      ],
+      "availability": "closed",
+      "capabilities": [
+        "Multimodal",
+        "Reasoning",
+        "Coding"
+      ],
+      "source": "https://qwen.ai/blog?id=qwen3.8-omni-flash",
+      "verification": "verified",
+      "event_type": "api_release",
+      "notes": "The September 18 model accepts text, images, audio and video and returns text. It uses the Flash-Next architecture."
+    },
+    {
       "id": "xai-2026-09-21-grok-4-7",
       "company": "xai",
       "date": "2026-09-21",
@@ -5094,6 +5338,23 @@
       "source": "https://x.ai/news/grok-4-7",
       "verification": "verified",
       "event_type": "model_release"
+    },
+    {
+      "id": "qwen-2026-09-21-qwen3-8-omni-flash-realtime",
+      "company": "qwen",
+      "date": "2026-09-21",
+      "title": "Qwen3.8-Omni-Flash-Realtime",
+      "models": [
+        "Qwen3.8-Omni-Flash-Realtime"
+      ],
+      "availability": "closed",
+      "capabilities": [
+        "Multimodal"
+      ],
+      "source": "https://docs.qwencloud.com/changelog/models",
+      "verification": "verified",
+      "event_type": "api_release",
+      "notes": "QwenCloud launched the separately named realtime endpoint on September 21. It supports text responses as well as audio."
     },
     {
       "id": "anth-2026-09-22-claude-opus-5-5",
@@ -5170,9 +5431,9 @@
       "date": "2026-10-06",
       "title": "Mistral Large 4 Preview",
       "models": [
-        "Mistral Large 4"
+        "Mistral Large 4 Preview"
       ],
-      "availability": "open",
+      "availability": "closed",
       "capabilities": [
         "Multimodal",
         "Reasoning",
@@ -5181,10 +5442,7 @@
       "source": "https://mistral.ai/news/mistral-large-4/",
       "verification": "verified",
       "event_type": "limited_preview",
-      "notes": "API preview of Mistral Large 4. Mistral announced weights by the end of October. Classified Open under this timeline’s near-term publication policy; the date remains the October 6 preview launch. The schedule is not confirmation of actual weight publication.",
-      "weight_status": "announced",
-      "weight_release_window": "by the end of October 2026",
-      "weight_schedule_source": "https://mistral.ai/news/mistral-large-4/"
+      "notes": "October 6 public API preview. Mistral later released a distinct production version with additional post-training and downloadable weights."
     },
     {
       "id": "anth-2026-10-07-claude-haiku-5-5",
@@ -5238,6 +5496,28 @@
       "source": "https://ai.google.dev/gemini-api/docs/changelog",
       "verification": "verified",
       "event_type": "model_release"
+    },
+    {
+      "id": "meta-2026-10-15-muse-spark-open",
+      "company": "meta",
+      "date": "2026-10-15",
+      "title": "Muse Spark Open",
+      "models": [
+        "Muse Spark Open"
+      ],
+      "availability": "open",
+      "capabilities": [
+        "Multimodal",
+        "Reasoning",
+        "Coding"
+      ],
+      "source": "https://research.meta.ai/blog/muse-spark-open",
+      "verification": "verified",
+      "event_type": "model_release",
+      "notes": "Meta published this 816B total, 42B active checkpoint with additional post-training on October 15 under the Muse Model License.",
+      "weight_status": "published",
+      "weight_release_date": "2026-10-15",
+      "weight_source": "https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B"
     },
     {
       "id": "deep-2026-10-17-deepseek-v4-1-flash-1017-model_update",
@@ -5300,11 +5580,52 @@
       "source": "https://www.kimi.com/code/docs/en/kimi-code/whats-new.html",
       "verification": "verified",
       "event_type": "api_release",
-      "notes": "First K3.1 series model launched on Kimi Code, Work, chat and API on October 23. Highspeed serves the same model and is not a separate release. Moonshot announced full weights by November 4. Classified Open under this timeline’s near-term publication policy; actual weight publication is not confirmed by this record.",
+      "notes": "First launched October 23 via Kimi Code, Work, chat and API. Moonshot published the weights on November 4. Highspeed serves the same model.",
       "related_model": "Kimi K3.1",
-      "weight_status": "announced",
-      "weight_release_window": "by November 4, 2026",
-      "weight_schedule_source": "https://www.kimi.com/en/blog/kimi-k3-1-pro"
+      "weight_status": "published",
+      "weight_release_date": "2026-11-04",
+      "weight_source": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro"
+    },
+    {
+      "id": "oai-2026-10-26-gpt-6-1-terra",
+      "company": "oai",
+      "date": "2026-10-26",
+      "title": "GPT-6.1 Terra",
+      "models": [
+        "GPT-6.1 Terra"
+      ],
+      "availability": "closed",
+      "capabilities": [
+        "Multimodal",
+        "Reasoning",
+        "Coding"
+      ],
+      "source": "https://help.openai.com/en/articles/9624314-model-release-notes",
+      "verification": "verified",
+      "event_type": "model_release",
+      "notes": "Launched October 26 in ChatGPT Work and Codex and via the API as gpt-6.1-terra. Designed for visual reasoning, computer use and writing."
+    },
+    {
+      "id": "mis-2026-10-29-mistral-large-4",
+      "company": "mis",
+      "date": "2026-10-29",
+      "title": "Mistral Large 4",
+      "models": [
+        "Mistral Large 4"
+      ],
+      "availability": "open",
+      "capabilities": [
+        "Multimodal",
+        "Reasoning",
+        "Coding"
+      ],
+      "source": "https://legal.mistral.ai/ai-governance/models/mistral-large-4/",
+      "verification": "verified",
+      "event_type": "general_availability",
+      "notes": "Mistral dates the production version to October 29. It received additional reinforcement learning after the October 6 preview. Downloadable weights were released October 29.",
+      "weight_status": "published",
+      "weight_release_date": "2026-10-29",
+      "weight_source": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B"
     },
     {
       "id": "hy-2026-11-04-hy4-ga",
@@ -5324,10 +5645,27 @@
       "verification": "verified",
       "event_type": "general_availability",
       "related_model": "Hy4",
-      "notes": "Tencent formally launched Hy4 on November 4 via Tencent Cloud TokenHub and other products. Tencent announced full model weights and system cards in the coming days. Classified Open under this timeline’s near-term publication policy; the original November 4 model launch date is retained. This is distinct from Hy4 Preview. The schedule is not confirmation of actual weight publication.",
-      "weight_status": "announced",
-      "weight_release_window": "in the days following the November 4, 2026 launch",
-      "weight_schedule_source": "https://www.tencent.com/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models/"
+      "notes": "Tencent formally launched Hy4 on November 4 via TokenHub and other products. The Instruct, FP8 and Base weights for this version were published on November 20.",
+      "weight_status": "published",
+      "weight_release_date": "2026-11-20",
+      "weight_source": "https://huggingface.co/tencent/Hy4"
+    },
+    {
+      "id": "goog-2026-11-05-gemini-omni-1-2-flash",
+      "company": "goog",
+      "date": "2026-11-05",
+      "title": "Gemini Omni 1.2 Flash",
+      "models": [
+        "Gemini Omni 1.2 Flash"
+      ],
+      "availability": "closed",
+      "capabilities": [
+        "Multimodal"
+      ],
+      "source": "https://aistudio.google.com/docs/changelog#11-05-2026",
+      "verification": "verified",
+      "event_type": "general_availability",
+      "notes": "The Gemini API made the model generally available on November 5. The 1.2 Flash model supports generated text responses and video output."
     },
     {
       "id": "anth-2026-11-09-claude-fable-mythos-5-2",
@@ -5400,10 +5738,10 @@
         "Coding",
         "Multimodal"
       ],
-      "source": "https://www.alibabacloud.com/help/en/model-studio/qwen4-max-preview",
+      "source": "https://docs.qwencloud.com/token-plan/token-plan-product-updates",
       "verification": "verified",
       "event_type": "limited_preview",
-      "notes": "Alibaba Cloud Model Studio documents a Token Plan-only preview from 10:00 November 11 to 24:00 November 25, 2026 (UTC+8), with retirement after that window. This is not a general-availability Qwen4-Max release or an open-weights release. API model ID: qwen4-max-preview.",
+      "notes": "Token Plan preview launched November 11 and retired November 25, 2026 (UTC+8). The November 16 standard release uses qwen4-max.",
       "id": "qwen-2026-11-11-qwen4-max-preview"
     },
     {
@@ -5446,6 +5784,25 @@
       "weight_release_date": "2026-11-18",
       "weight_source": "https://huggingface.co/tencent/Hy4-flash",
       "notes": "First released November 16 through Tencent Cloud TokenHub. Tencent published the Instruct, FP8 and Base checkpoints on November 18 under the Tencent Hy License."
+    },
+    {
+      "id": "qwen-2026-11-16-qwen4-max",
+      "company": "qwen",
+      "date": "2026-11-16",
+      "title": "Qwen4-Max",
+      "models": [
+        "Qwen4-Max"
+      ],
+      "availability": "closed",
+      "capabilities": [
+        "Multimodal",
+        "Reasoning",
+        "Coding"
+      ],
+      "source": "https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max",
+      "verification": "verified",
+      "event_type": "general_availability",
+      "notes": "The standard Qwen4-Max release launched on November 16. Its November 11 Token Plan preview used a different model ID."
     },
     {
       "id": "oai-2026-11-17-gpt-6-2-family",
@@ -5506,6 +5863,28 @@
       "notes": "First available November 23 via GLM Coding Plan, ZCode and Z.ai Chat. Z.ai listed the general API as coming soon and plans to publish weights after safety hardening. Weight publication is unscheduled."
     },
     {
+      "id": "hy-2026-11-24-hy-mt3-family",
+      "company": "hy",
+      "date": "2026-11-24",
+      "title": "Hy-MT3 Family",
+      "models": [
+        "Hy-MT3-1.8B",
+        "Hy-MT3-7B",
+        "Hy-MT3-30B-A3B"
+      ],
+      "availability": "open",
+      "capabilities": [
+        "General"
+      ],
+      "source": "https://github.com/Tencent-Hunyuan/Hy-MT3#news",
+      "verification": "verified",
+      "event_type": "model_release",
+      "notes": "The three text translation checkpoints were published together on Hugging Face and ModelScope.",
+      "weight_status": "published",
+      "weight_release_date": "2026-11-24",
+      "weight_source": "https://huggingface.co/collections/tencent/hy-mt3"
+    },
+    {
       "id": "mini-2026-12-03-minimax-m4",
       "company": "mini",
       "date": "2026-12-03",
@@ -5526,6 +5905,50 @@
       "weight_release_window": "targeted within a few weeks of the announcement, pending safety evaluations",
       "weight_schedule_source": "https://www.minimax.io/blog/m4",
       "notes": "Launched December 3 via MiniMax Code and API. The model has 2.74T total parameters, 66B active parameters per token and a 1M-token context window. The official M4 repository still listed weight publication as pending on December 7, 2026."
+    },
+    {
+      "id": "goog-2026-12-03-medgemma-2-family",
+      "company": "goog",
+      "date": "2026-12-03",
+      "title": "MedGemma 2 Family",
+      "models": [
+        "MedGemma 2 E4B",
+        "MedGemma 2 26B-A4B"
+      ],
+      "availability": "open",
+      "capabilities": [
+        "Multimodal",
+        "Reasoning"
+      ],
+      "source": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+      "verification": "verified",
+      "event_type": "general_availability",
+      "notes": "Google released two instruction-tuned Gemma 4 checkpoints for health AI development. They take multimodal input and generate text.",
+      "weight_status": "published",
+      "weight_release_date": "2026-12-03",
+      "weight_source": "https://huggingface.co/collections/google/medgemma-2"
+    },
+    {
+      "id": "qwen-2026-12-03-qwen4-35b-a3b",
+      "company": "qwen",
+      "date": "2026-12-03",
+      "title": "Qwen4-35B-A3B",
+      "models": [
+        "Qwen4-35B-A3B"
+      ],
+      "availability": "open",
+      "capabilities": [
+        "Multimodal",
+        "Reasoning",
+        "Coding"
+      ],
+      "source": "https://rits.shanghai.nyu.edu/ai/qwen4-35b-a3b-open-weights-day-one-support",
+      "verification": "verified",
+      "event_type": "model_release",
+      "notes": "Public weights were documented on December 3, while the Qwen GitHub release log and QwenCloud announcement use December 4. The official FP8 quantization serves the same model. The checkpoints use Apache 2.0.",
+      "weight_status": "published",
+      "weight_release_date": "2026-12-03",
+      "weight_source": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
     }
   ],
   "availabilityPolicy": "Open includes published models and models with an explicit, sourced commitment to publish weights within a few months. An unspecified future open-source intention alone is insufficient. Model dates use the original public launch; later weight publication is metadata, never a duplicate launch."

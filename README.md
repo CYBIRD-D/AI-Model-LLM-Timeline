@@ -24,9 +24,11 @@ An interactive release-history explorer for text-generating AI models, hosted on
 
 The timeline "Named models" counter counts expanded display labels derived from explicitly specified variants. Because some legacy source labels are ambiguous, it is not a definitive count of all published models.
 
-The site loads its release records from [`data/releases.json`](./data/releases.json). This file currently contains **347 release entries**. Four duplicate weight-publication events have been merged into their original model launches. Entries migrated from the previous HTML version are **not automatically validated**; newly added entries carry source URLs and verification status.
+The site loads its release records from [`data/releases.json`](./data/releases.json). This file currently contains **368 release entries**. Four duplicate weight-publication events have been merged into their original model launches. Entries migrated from the previous HTML version are **not automatically validated**; newly added entries carry source URLs and verification status.
 
-**Coverage:** The latest documented release in this dataset is **December 3, 2026** (MiniMax M4). The dataset update date is **December 7, 2026**. Coverage of releases before and after May 2026 is selective, **not an exhaustive census**. Historical entries without primary sources remain unverified; the page exposes missing references rather than inventing them.
+**Coverage:** The latest documented releases share the date **December 3, 2026**. They are MiniMax M4, MedGemma 2, and Qwen4-35B-A3B. The dataset update date is **December 7, 2026**. Historical coverage is selective, and entries without primary sources carry an unverified label.
+
+Qwen4-35B-A3B uses the [first documented public weight availability on December 3](https://rits.shanghai.nyu.edu/ai/qwen4-35b-a3b-open-weights-day-one-support). The [Qwen release log](https://github.com/QwenLM/Qwen4#news) dates its announcement to December 4.
 
 A data entry has the following structure:
 
@@ -55,13 +57,13 @@ A data entry has the following structure:
 | MiniMax M3 | 2026-06-01 | Published 2026-06-12 |
 | Kimi K3 | 2026-07-16 | Published 2026-07-27 |
 | DeepSeek-V4-Flash-Vision-Exp | 2026-08-21 | Published 2026-08-31 |
-| Mistral Large 4 Preview | 2026-10-06 | Publication announced by the end of October |
 | MiniMax M3.1 Flash | 2026-10-19 | Published 2026-10-23 |
-| Kimi K3.1 Pro | 2026-10-23 | Publication announced by November 4 |
-| Tencent Hy4 | 2026-11-04 | Publication announced in the coming days |
+| Kimi K3.1 Pro | 2026-10-23 | Published 2026-11-04 |
+| Mistral Large 4 | 2026-10-29 | Published 2026-10-29 |
+| Tencent Hy4 | 2026-11-04 | Published 2026-11-20 |
 | MiniMax M4 | 2026-12-03 | Publication targeted within a few weeks, pending safety evaluations |
 
-Sources for announced schedules: [Mistral](https://mistral.ai/news/mistral-large-4/), [Kimi](https://www.kimi.com/en/blog/kimi-k3-1-pro), [Tencent](https://www.tencent.com/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models/), [MiniMax](https://www.minimax.io/blog/m4), and [Z.ai](https://z.ai/blog/glm-5.3) (GLM-5.3: within two weeks of its August 14 launch).
+The October 6 Mistral Large 4 API preview is Closed. Mistral released the [separately post-trained production version](https://mistral.ai/news/mistral-large-4-oss/) with weights on October 29.
 
 ## November 13, 2026: Carbon, Hydrogen, Ember, and Qwen4-Max Preview
 
@@ -69,15 +71,15 @@ Five official, dated releases have been added to the timeline (four November 13 
 
 | Release date | Model | Availability at release | Official source |
 | --- | --- | --- | --- |
-| 2026-11-04 | Tencent Hy4 (formal launch) | Open (announced weight schedule) | [Tencent](https://www.tencent.com/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models/) |
+| 2026-11-04 | Tencent Hy4 (formal launch) | Open (weights published November 20) | [Tencent](https://www.tencent.com/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models/) |
 | 2026-11-09 | Muse Ember 1.0 (API model ID: `muse-ember-1.0`) | Closed | [Meta AI Research](https://research.meta.ai/blog/muse-ember) |
 | 2026-11-10 | Gemini 4 Carbon | Closed | [Google](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/) |
 | 2026-11-11 | Qwen4-Max-Preview (`qwen4-max-preview`) | Closed | [Alibaba Cloud](https://www.alibabacloud.com/help/en/model-studio/qwen4-max-preview) |
 | 2026-11-12 | Gemini 4 Hydrogen | Closed | [Google](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/) |
 
-**Important classification details:** The Qwen4 model is a **Token Plan-only preview** dated November 11–25, not a full general-availability release of Qwen4-Max. Google's general Carbon release was November 10, after earlier restricted cybersecurity access whose exact start date is not stated in the main announcement. Qwen4-Max Preview, Carbon, Hydrogen and Ember remain Closed.
+Qwen4-Max Preview was available on Token Plan from November 11 to 25. The [standard Qwen4-Max release](https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max) followed on November 16 under its own model ID. Google's general Carbon release started on November 10 after an earlier restricted rollout.
 
-**Tencent Hy4 (formal release) added:** Tencent announced Hy4 on **November 4, 2026**, distinct from the earlier Hy4 Preview. The formal model appears under its own **Tencent Hunyuan** lane as Open under the announced near-term publication policy. Its timeline date remains November 4. The separately released Preview's weights must not be conflated with the formal release. **HY5** remains outside the timeline until a verifiable public release. [Official Tencent announcement](https://www.tencent.com/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models/).
+Tencent's August 28 Hy4 Preview and November 4 Hy4 are distinct releases. The November 20 publication of the [formal Hy4 weights](https://huggingface.co/tencent/Hy4) appears in the latter release's Details.
 
 ## October 24, 2026: checkpoint revisions and launches
 
@@ -96,7 +98,7 @@ Also corrected the existing `DeepSeek-V3-0324` release date from March 25 to **M
 
 **Newly released model events:**
 - **October 19:** `MiniMax-M3.1-Flash` launched via API. Its Open record keeps this date; the October 23 weight publication under the **MiniMax Community License** appears in Details.
-- **October 23:** `Kimi K3.1 Pro` became available via Kimi apps, Code, Work and API. It is Open under the announced near-term publication policy, with Moonshot's **November 4, 2026** weight commitment recorded separately from the launch date. The faster Highspeed serving tier uses the same model and is not given its own release card.
+- **October 23** brought `Kimi K3.1 Pro` to Kimi apps, Code, Work and API. Moonshot published the [weights](https://huggingface.co/moonshotai/Kimi-K3.1-Pro) on November 4. Highspeed serves the same model.
 
 Use DeepSeek's [API changelog](https://api-docs.deepseek.com/updates/) and [1017 release announcement](https://api-docs.deepseek.com/news/news261017/), [Moonshot's Kimi Code release history](https://www.kimi.com/code/docs/en/kimi-code/whats-new.html), MiniMax's [October 19 announcement](https://www.minimax.io/blog/minimax-m31f), and the [official October 23 weights](https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash) to audit these dates. The model drawer links to first-party weight repositories where applicable.
 
@@ -118,9 +120,9 @@ This refresh uses the [companion API pricing repository](https://github.com/CYBI
 | Moonshot / Kimi | 4 | Kimi announcements and Kimi Code changelog |
 | MiniMax | 2 | MiniMax's model announcement and June 12 downloadable weights |
 
-**One model launch, with separate weight metadata.** Kimi K3 stays on July 16 and MiniMax M3 on June 1, 2026. Their July 27 and June 12 weight publications appear in Details. Mistral Large 4 Preview stays on October 6 and is Open under the sourced near-term publication policy.
+**One model launch, with separate weight metadata.** The timeline dates Kimi K3 to July 16 and MiniMax M3 to June 1, 2026. Their July 27 and June 12 weight publications appear in Details.
 
-We retain provider-specific dates, avoid fake release dates inferred from prices or marketing names, and do not create separate model entries for API service-speed tiers (such as HighSpeed). OCR-only, embeddings-only, speech-only, image-generation-only and video-generation-only systems are out of scope for the text-producing LLM timeline. The original April 29 Mistral Medium 3.5 entry was also corrected to Open based on Mistral's first-party model lifecycle and licensing documentation.
+The timeline covers language models that generate text, including multimodal and text translation models. It excludes world models, embedding models, OCR-only systems and models limited to image, video, audio or transcription output. API speed tiers use their underlying model's release entry. The original April 29 Mistral Medium 3.5 entry was also corrected to Open based on Mistral's first-party model lifecycle and licensing documentation.
 
 **Availability is the model's category under this project's policy.** The original launch date stays fixed when weight information is updated. Do not add duplicate model launches for weight publication.
 
