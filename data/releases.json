@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
   "datasetUpdated": "2026-12-16",
-  "coverageThrough": "2026-12-11",
+  "coverageThrough": "2026-12-14",
   "notes": "Selective text-generating LLM history. Dates identify original public model launches or distinct dated checkpoint revisions. Later publication of the same weights is metadata and does not add another model release. Open/Closed classification follows availabilityPolicy, with announced schedules distinguished from confirmed weight publication. Legacy migrated records remain partly unverified. The timeline covers language models that generate text, including multimodal and text translation models. World models, embedding models, OCR-only systems and models whose output is limited to images, video, audio or transcription are out of scope.",
   "events": [
     {
@@ -5968,6 +5968,28 @@
       "verification": "verified",
       "event_type": "general_availability",
       "notes": "Launched December 11 in the API with staged rollout in ChatGPT Work and Codex."
+    },
+    {
+      "id": "ds-2026-12-14-deepseek-v41-flash-1214",
+      "company": "deep",
+      "date": "2026-12-14",
+      "title": "DeepSeek-V4.1-Flash-1214",
+      "models": [
+        "DeepSeek-V4.1-Flash-1214"
+      ],
+      "availability": "open",
+      "capabilities": [
+        "Multimodal",
+        "Reasoning",
+        "Coding"
+      ],
+      "source": "https://api-docs.deepseek.com/news/news261214/",
+      "verification": "verified",
+      "event_type": "model_update",
+      "notes": "New checkpoint released on Web, App and API; existing deepseek-flash alias and prices unchanged. MIT-licensed weights published.",
+      "related_model": "DeepSeek-V4.1-Flash",
+      "weight_source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "weight_release_date": "2026-12-14"
     }
   ],
   "availabilityPolicy": "Open includes published models and models with an explicit, sourced commitment to publish weights within a few months. An unspecified future open-source intention alone is insufficient. Model dates use the original public launch; later weight publication is metadata, never a duplicate launch."
