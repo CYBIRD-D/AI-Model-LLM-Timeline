@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
-  "datasetUpdated": "2026-12-07",
-  "coverageThrough": "2026-12-03",
+  "datasetUpdated": "2026-12-16",
+  "coverageThrough": "2026-12-11",
   "notes": "Selective text-generating LLM history. Dates identify original public model launches or distinct dated checkpoint revisions. Later publication of the same weights is metadata and does not add another model release. Open/Closed classification follows availabilityPolicy, with announced schedules distinguished from confirmed weight publication. Legacy migrated records remain partly unverified. The timeline covers language models that generate text, including multimodal and text translation models. World models, embedding models, OCR-only systems and models whose output is limited to images, video, audio or transcription are out of scope.",
   "events": [
     {
@@ -5949,6 +5949,25 @@
       "weight_status": "published",
       "weight_release_date": "2026-12-03",
       "weight_source": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    },
+    {
+      "id": "oai-2026-12-11-gpt-6-3-astra",
+      "company": "oai",
+      "date": "2026-12-11",
+      "title": "GPT-6.3 Astra",
+      "models": [
+        "GPT-6.3 Astra"
+      ],
+      "availability": "closed",
+      "capabilities": [
+        "Multimodal",
+        "Reasoning",
+        "Coding"
+      ],
+      "source": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "verification": "verified",
+      "event_type": "general_availability",
+      "notes": "Launched December 11 in the API with staged rollout in ChatGPT Work and Codex."
     }
   ],
   "availabilityPolicy": "Open includes published models and models with an explicit, sourced commitment to publish weights within a few months. An unspecified future open-source intention alone is insufficient. Model dates use the original public launch; later weight publication is metadata, never a duplicate launch."
