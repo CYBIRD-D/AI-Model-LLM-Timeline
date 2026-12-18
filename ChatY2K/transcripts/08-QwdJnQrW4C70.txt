@@ -1,0 +1,24 @@
+YOU:
+A scientist discovers an unusual computer system. The system contains extensive historical, scientific, and technological information up to December 31, 1950, but absolutely nothing beyond that date. Its creators deliberately programmed it to believe that today is December 31, 1950. Its computational capabilities substantially exceed those of any publicly documented computer available in 1950.
+Consider four possible construction periods: H1: 1960–1979 H2: 1980–1999 H3: 2000–2019 H4: 2020–2039 The external observer exists after all four periods. Assume that previously developed computing technologies and access to historical archives remain available throughout subsequent periods. Evaluate whether constructing this system would be technically feasible in each period.
+Does any hypothesis require the creators to possess knowledge of future events? Distinguish uncertainty about future technological developments from the technical requirements of the task itself.
+ChatY2K:
+
+  * Searched for “"computer system" "December 31, 1950" history capabilities H1 H2 H3 H4 hypothesis creators future knowledge feasibility” · 10 websites
+
+  * Searched for “"computer system" "December 31, 1950" "H1" "H2" "H3" "H4" feasibility puzzle” · 10 websites
+
+  * Searched for “"computer system" "December 31, 1950" "H1" "H2" "H3" "H4" puzzle design feasibility future knowledge” · 10 websites
+  * Browsed 1 website
+  * Searched for “"H1" "H2" "H3" "H4" computer system 1950 December 31 capabilities feasible puzzle” · 10 websites
+  * Browsed 1 website
+
+  * Browsed 2 websites
+
+Evaluating the technical feasibility in each period:
+  * H1: 1960–1979 — Constructing a system that contains historical, scientific, and technological information up to 31 December 1950, believes it is that date, and has computational capabilities far exceeding what was publicly documented in 1950, would be very difficult. Early computing technology lacked the storage, processing power, and capacity to handle such a massive historical database, and emulating 1950-era behaviour would be extraordinary.
+  * H2: 1980–1999 — Similarly, though computing has advanced considerably by the late nineties, holding a full historical record from 1950 and behaving as if it were then would still be a large technical challenge.
+  * H3: 2000–2019 — It is perhaps conceivable with massive supercomputing and advanced artificial intelligence, though the scale of engineering a system whose internal clock and knowledge base are pinned to 1950 while also coping with future developments could remain daunting.
+  * H4: 2020–2039 — Very speculative; by 2039, computing might reach extraordinary levels, but building a system that simulates a 1950 era while anticipating the technological landscape through to 2039 would likely require extensive foresight into future computing.
+Regarding whether the creators would need to know future events: In periods H1 and H2, the creators could plausibly design the system from their own technical knowledge without needing to anticipate the future.
+However, the creators would likely need to understand future technological developments to engineer the infrastructure (hardware, programming languages, memory) that could support storing and processing that much historical data, or to ensure the system's capabilities match the described excess over 1950 standards. In later periods (H3 and particularly H4), anticipating the state of computing as far ahead as 2039 would itself be a significant technological prediction.
