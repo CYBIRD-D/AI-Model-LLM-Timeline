@@ -24,9 +24,9 @@ An interactive release-history explorer for text-generating AI models, hosted on
 
 The timeline "Named models" counter counts expanded display labels derived from explicitly specified variants. Because some legacy source labels are ambiguous, it is not a definitive count of all published models.
 
-The site loads its release records from [`data/releases.json`](./data/releases.json). This file currently contains **368 release entries**. Four duplicate weight-publication events have been merged into their original model launches. Entries migrated from the previous HTML version are **not automatically validated**; newly added entries carry source URLs and verification status.
+The site loads its release records from [`data/releases.json`](./data/releases.json). This file currently contains **372 release entries**. Four duplicate weight-publication events have been merged into their original model launches. Entries migrated from the previous HTML version are **not automatically validated**; newly added entries carry source URLs and verification status.
 
-**Coverage:** The latest documented releases share the date **December 3, 2026**. They are MiniMax M4, MedGemma 2, and Qwen4-35B-A3B. The dataset update date is **December 7, 2026**. Historical coverage is selective, and entries without primary sources carry an unverified label.
+**Coverage:** The latest documented releases are [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) and [Muse Glimmer 1.5 30B](https://research.meta.ai/blog/muse-glimmer-1-5), both released on **December 18, 2026**. The dataset update date is **December 19, 2026**. Historical coverage is selective, and entries without primary sources carry an unverified label.
 
 Qwen4-35B-A3B uses the [first documented public weight availability on December 3](https://rits.shanghai.nyu.edu/ai/qwen4-35b-a3b-open-weights-day-one-support). The [Qwen release log](https://github.com/QwenLM/Qwen4#news) dates its announcement to December 4.
 
