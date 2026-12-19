@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
-  "datasetUpdated": "2026-12-16",
-  "coverageThrough": "2026-12-14",
+  "datasetUpdated": "2026-12-19",
+  "coverageThrough": "2026-12-18",
   "notes": "Selective text-generating LLM history. Dates identify original public model launches or distinct dated checkpoint revisions. Later publication of the same weights is metadata and does not add another model release. Open/Closed classification follows availabilityPolicy, with announced schedules distinguished from confirmed weight publication. Legacy migrated records remain partly unverified. The timeline covers language models that generate text, including multimodal and text translation models. World models, embedding models, OCR-only systems and models whose output is limited to images, video, audio or transcription are out of scope.",
   "events": [
     {
@@ -5990,6 +5990,45 @@
       "related_model": "DeepSeek-V4.1-Flash",
       "weight_source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "weight_release_date": "2026-12-14"
+    },
+    {
+      "id": "goog-2026-12-18-gemini-helium",
+      "company": "goog",
+      "date": "2026-12-18",
+      "title": "Gemini Helium",
+      "models": [
+        "Gemini Helium"
+      ],
+      "availability": "closed",
+      "capabilities": [
+        "Reasoning",
+        "Coding",
+        "Multimodal"
+      ],
+      "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "verification": "verified",
+      "event_type": "model_release",
+      "notes": "Launched in the Gemini API and Google AI Studio as gemini-helium."
+    },
+    {
+      "id": "meta-2026-12-18-muse-glimmer-1-5-30b",
+      "company": "meta",
+      "date": "2026-12-18",
+      "title": "Muse Glimmer 1.5 30B",
+      "models": [
+        "Muse Glimmer 1.5 30B"
+      ],
+      "availability": "open",
+      "capabilities": [
+        "General",
+        "Coding",
+        "Multimodal"
+      ],
+      "source": "https://research.meta.ai/blog/muse-glimmer-1-5",
+      "verification": "verified",
+      "event_type": "model_release",
+      "weight_source": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "weight_release_date": "2026-12-18"
     }
   ],
   "availabilityPolicy": "Open includes published models and models with an explicit, sourced commitment to publish weights within a few months. An unspecified future open-source intention alone is insufficient. Model dates use the original public launch; later weight publication is metadata, never a duplicate launch."
