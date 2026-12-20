@@ -1,5 +1,7 @@
 # AI Model Timeline
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](./LICENSE)
+
 An interactive release-history explorer for text-generating AI models, hosted on GitHub Pages.
 
 **Live site:** https://cybird-d.github.io/AI-Model-LLM-Timeline/
@@ -161,3 +163,4 @@ Please [open an issue](https://github.com/CYBIRD-D/AI-Model-LLM-Timeline/issues/
 
 Related project: [Official LLM API Pricing Tracker](https://github.com/CYBIRD-D/LLM-API-Official-Pricing-Tracker).
 
+Original work by CYBIRD-D is licensed under [MITNC-1.0](./LICENSE). Third-party materials retain their original terms.
