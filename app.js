@@ -248,6 +248,7 @@ const NAMED_FAMILY_MEMBERS={
   ["codex-1",/^(?:codex-1|codex-mini-latest)$/i]
  ]),
  mis:new Map([
+  ["mistral 5",/^Mistral 5 (?:Nano|Flash)$/i],
   ["ministral 3",/^Ministral 3\s*-\s*\d+B$/i],
   ["devstral 2",/^Devstral(?: Small)? 2$/i],
   ["voxtral",/^Voxtral (?:Small|Mini)$/i]
@@ -414,8 +415,8 @@ const DOT_TIER_RULES={
   secondary:[/^Llama 3\.2\b|^Llama 4 Scout\b|^Muse Wonder$/i]
  },
  mis:{
-  flagship:[/^Mistral (?:7B 0\.1|Large \d|Medium (?:1\.0|3\.[015]))\b|^Mixtral 8x(?:7|22)B\b/i],
-  secondary:[/^Mistral (?:7B 0\.[23]|Small|NeMo)\b|^Pixtral Large\b|^Magistral Medium\b|^Devstral (?:2|Medium)\b/i]
+  flagship:[/^Mistral (?:5 Flash|7B 0\.1|Large \d|Medium (?:1\.0|3\.[015]))\b|^Mixtral 8x(?:7|22)B\b/i],
+  secondary:[/^Mistral (?:5 Nano|7B 0\.[23]|Small|NeMo)\b|^Pixtral Large\b|^Magistral Medium\b|^Devstral (?:2|Medium)\b/i]
  },
  deep:{
   flagship:[/^DeepSeek-(?:LLM|V[23](?:\.\d+)?(?:$|-(?!Lite\b))|R1(?:$|-\d{4}$)|V4(?:\.\d+)?-Pro\b)/i],
@@ -433,10 +434,10 @@ const DOT_TIER_RULES={
   flagship:[/^ChatGLM(?:-130B|[23]-6B)$|^GLM-4(?:$|-0520$|-Plus$|-9B(?:-Chat)?$|-32B(?:-Base)?-0414$)/i,/^GLM-(?:4\.[567]|5(?:\.\d+)?|Z1(?:-Rumination)?-32B-0414)$/i],
   secondary:[/^ChatGLM-6B$|^GLM-(?:4-9B-(?:Chat-1M|0414)|4V-9B|Z1-9B-0414|(?:4\.\d|5\.\d)-(?:Air|Flash))$/i]
  },
- hy:{flagship:[/^Hy[34](?: Preview)?$/i],secondary:[/^Hy4[ -]Flash$/i]},
+ hy:{flagship:[/^Hy[34](?: Preview)?$/i],secondary:[/^Hy4(?:\.1)?[ -]Flash$/i]},
  moon:{
   flagship:[/^moonshot-v1$|^(?:Kimi[ -])?k1(?:\.5)?$|^Moonlight-16B-A3B$/i,/^Kimi[ -]K(?:2(?:$|-0905$|-thinking$|\.[56]$)|3(?:$|\.1 Pro$))/i],
-  secondary:[/^moonshot-v1-auto$|^kimi-thinking-preview$|^Kimi[ -]K2\.(?:7 Code|8 Preview)$|^Kimi-(?:VL|Dev|Linear)\b/i]
+  secondary:[/^Kimi K3\.2 Flash$|^moonshot-v1-auto$|^kimi-thinking-preview$|^Kimi[ -]K2\.(?:7 Code|8 Preview)$|^Kimi-(?:VL|Dev|Linear)\b/i]
  },
  mini:{
   flagship:[/^abab6(?:-chat|\.5)?$|^MiniMax[ -](?:Text-01|M[1-4](?:\.\d+)?)$/i],

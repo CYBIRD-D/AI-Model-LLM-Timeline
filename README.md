@@ -26,9 +26,9 @@ An interactive release-history explorer for text-generating AI models, hosted on
 
 The timeline "Named models" counter counts expanded display labels derived from explicitly specified variants. Because some legacy source labels are ambiguous, it is not a definitive count of all published models.
 
-The site loads its release records from [`data/releases.json`](./data/releases.json). This file currently contains **372 release entries**. Four duplicate weight-publication events have been merged into their original model launches. Entries migrated from the previous HTML version are **not automatically validated**; newly added entries carry source URLs and verification status.
+The site loads its release records from [`data/releases.json`](./data/releases.json). This file currently contains **376 release entries**. Four duplicate weight-publication events have been merged into their original model launches. Entries migrated from the previous HTML version are **not automatically validated**; newly added entries carry source URLs and verification status.
 
-**Coverage:** The latest documented releases are [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) and [Muse Glimmer 1.5 30B](https://research.meta.ai/blog/muse-glimmer-1-5), both released on **December 18, 2026**. The dataset update date is **December 19, 2026**. Historical coverage is selective, and entries without primary sources carry an unverified label.
+**Coverage:** Updated December 26, 2026 through [Hy4.1 flash](https://huggingface.co/tencent/Hy4.1-flash) on December 24. The December update also includes Mistral 5 Nano and Flash, Claude Opus and Sonnet 5.6, and Kimi K3.2 Flash. Historical coverage is selective, and entries without primary sources carry an unverified label.
 
 Qwen4-35B-A3B uses the [first documented public weight availability on December 3](https://rits.shanghai.nyu.edu/ai/qwen4-35b-a3b-open-weights-day-one-support). The [Qwen release log](https://github.com/QwenLM/Qwen4#news) dates its announcement to December 4.
 
@@ -64,6 +64,7 @@ A data entry has the following structure:
 | Mistral Large 4 | 2026-10-29 | Published 2026-10-29 |
 | Tencent Hy4 | 2026-11-04 | Published 2026-11-20 |
 | MiniMax M4 | 2026-12-03 | Publication targeted within a few weeks, pending safety evaluations |
+| Kimi K3.2 Flash | [2026-12-21](https://www.kimi.com/code/docs/en/kimi-code/whats-new.html) | [Weights announced for the coming weeks](https://www.kimi.com/en/blog/kimi-k3-2-flash) |
 
 The October 6 Mistral Large 4 API preview is Closed. Mistral released the [separately post-trained production version](https://mistral.ai/news/mistral-large-4-oss/) with weights on October 29.
 

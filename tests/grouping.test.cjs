@@ -33,9 +33,11 @@ test('OpenAI families keep each launch date and retain their members in every ca
  assert.equal(groups.find(g=>g.date==='2025-04-16').family,undefined);
 });
 
-test('Named Mistral, Meta and Hunyuan families retain their variants on one card',()=>{
- const entries=data.events.filter(e=>['mis','meta','hy'].includes(e.company));
+test('Named Mistral, Claude, Meta and Hunyuan families retain their variants on one card',()=>{
+ const entries=data.events.filter(e=>['mis','meta','hy','anth'].includes(e.company));
  const families=[
+  ['2026-12-17','Mistral 5 Family',['Mistral 5 Nano','Mistral 5 Flash']],
+  ['2026-12-21','Claude 5.6 Family',['Claude Opus 5.6','Claude Sonnet 5.6']],
   ['2025-07-15','Voxtral Family',['Voxtral Small','Voxtral Mini']],
   ['2025-12-02','Ministral 3 Family',['Ministral 3 - 3B','Ministral 3 - 8B','Ministral 3 - 14B']],
   ['2025-12-09','Devstral 2 Family',['Devstral 2','Devstral Small 2']],
