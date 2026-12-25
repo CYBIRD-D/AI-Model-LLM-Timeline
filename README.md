@@ -26,7 +26,7 @@ An interactive release-history explorer for text-generating AI models, hosted on
 
 The timeline "Named models" counter counts expanded display labels derived from explicitly specified variants. Because some legacy source labels are ambiguous, it is not a definitive count of all published models.
 
-The site loads its release records from [`data/releases.json`](./data/releases.json). This file currently contains **376 release entries**. Four duplicate weight-publication events have been merged into their original model launches. Entries migrated from the previous HTML version are **not automatically validated**; newly added entries carry source URLs and verification status.
+The site loads its release records from [`data/releases.json`](./data/releases.json). This file currently contains **378 release entries**. Four duplicate weight-publication events have been merged into their original model launches. Entries migrated from the previous HTML version are **not automatically validated**; newly added entries carry source URLs and verification status.
 
 **Coverage:** Updated December 26, 2026 through [Hy4.1 flash](https://huggingface.co/tencent/Hy4.1-flash) on December 24. The December update also includes Mistral 5 Nano and Flash, Claude Opus and Sonnet 5.6, and Kimi K3.2 Flash. Historical coverage is selective, and entries without primary sources carry an unverified label.
 

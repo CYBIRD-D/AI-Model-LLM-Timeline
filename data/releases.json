@@ -4609,6 +4609,25 @@
       "event_type": "model_release"
     },
     {
+      "id": "qwen-2026-06-09-qwen3-7-max-2026-06-08",
+      "company": "qwen",
+      "date": "2026-06-09",
+      "title": "Qwen3.7-Max-2026-06-08",
+      "models": [
+        "Qwen3.7-Max-2026-06-08"
+      ],
+      "availability": "closed",
+      "capabilities": [
+        "Reasoning",
+        "Coding",
+        "Multimodal"
+      ],
+      "source": "https://help.aliyun.com/zh/model-studio/newly-released-models",
+      "verification": "verified",
+      "event_type": "api_snapshot",
+      "notes": "The June 8 checkpoint added visual understanding to the May 20 text model. Alibaba listed it in China on June 9 and internationally on June 10."
+    },
+    {
       "id": "goog-2026-06-10-diffusiongemma-26b-a4b",
       "company": "goog",
       "date": "2026-06-10",
@@ -5949,6 +5968,25 @@
       "weight_status": "published",
       "weight_release_date": "2026-12-03",
       "weight_source": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    },
+    {
+      "id": "meta-2026-12-08-muse-ember-1-1",
+      "company": "meta",
+      "date": "2026-12-08",
+      "title": "Muse Ember 1.1",
+      "models": [
+        "Muse Ember 1.1"
+      ],
+      "availability": "closed",
+      "capabilities": [
+        "Reasoning",
+        "Coding",
+        "Multimodal"
+      ],
+      "source": "https://openrouter.ai/meta/muse-ember-1.1",
+      "verification": "verified",
+      "event_type": "general_availability",
+      "notes": "Meta dated its developer announcement December 7. The research post and OpenRouter list December 8. Available in Muse Code and the Meta Model API as muse-ember-1.1."
     },
     {
       "id": "oai-2026-12-11-gpt-6-3-astra",
